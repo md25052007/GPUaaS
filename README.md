@@ -85,6 +85,8 @@ Python · NumPy · pandas · PyTorch · scikit-learn · PuLP · Google Colab · 
 
 **Mentors:** Sanskruti Sandeep Hiwase, D Maithreya
 
+**Mentees:** Adrian Vincent Carvalho, C Sree Chaitra, Sankalp Saxena, Yashas S
+
 ## Reference
 
 F. Filippini, M. Lattuada, M. Ciavotta, A. Jahani, D. Ardagna and E. Amaldi, "A Path Relinking Method for the Joint Online Scheduling and Capacity Allocation of DL Training Workloads in GPU as a Service Systems," *IEEE Transactions on Services Computing*, vol. 16, no. 3, pp. 1630–1646, 2023.
