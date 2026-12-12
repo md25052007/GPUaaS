@@ -27,7 +27,7 @@ The scheduler then decides when sharing a GPU is worth the slowdown.
 
 | Weeks | Phase | Goal |
 |---|---|---|
-| 1–4 | Learning | Python, Git, scheduling basics, optimization, PyTorch and GPU timing, simulation |
+| 1–4 | Learning | Python, Git, pytest, scheduling basics, optimization, PyTorch and GPU timing, simulation |
 | 5–6 | Build the world | Simulator, baseline schedulers, runtime predictor |
 | 7–8 | Reproduce the paper | Path-relinking scheduler that beats the baselines |
 | 9–10 | Go beyond | GPU sharing: slowdown model, MPS-style and MIG-style scheduling |
@@ -38,8 +38,11 @@ The week 8 milestone doesn't move. If time runs short, MIG-style sharing is cut 
 ## Checklist
 
 ### Weeks 1–4: Learning
-- [ ] Accounts set up (GitHub, Colab, Kaggle with phone verification)
-- [ ] Week 1: FIFO vs EDF vs Priority simulator, with tests
+- [x] Accounts set up (GitHub, Colab, Kaggle with phone verification)
+- [x] Week 1: Python, NumPy/pandas and Git basics
+- [x] Week 1: pytest basics
+- [x] Week 1: scheduling basics (FIFO, EDF, Priority, tardiness)
+- [x] Week 1: FIFO vs EDF vs Priority simulator, with tests
 - [ ] Week 2: bin packing solved exactly, greedily, and with GRASP + path relinking
 - [ ] Week 3: mini GPU profiler and runtime regression model
 - [ ] Week 3: test whether NVIDIA MPS runs on Colab/Kaggle
