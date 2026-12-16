@@ -1,0 +1,6 @@
+job_id,arrival,duration,deadline
+J1,0,5,4
+J2,0,3,12
+J3,7,15,20
+J4,20,5,30
+J5,16,5,27
