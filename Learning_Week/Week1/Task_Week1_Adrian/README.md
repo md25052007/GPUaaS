@@ -42,7 +42,7 @@ EDF schedules jobs according to their deadlines.
 
 ## 3. Task Details
 
-The dataclass is in the task1 folder. The test run on 3 jobs is in the testing folder. All the other experiments are in the experiments subfolder, present in gpu_scheduler.
+The dataclass is in the task1 folder. The test run on 3 jobs is in the testing folder. All the other experiments are in the `experiments.py`, present in gpu_scheduler folder.
 
 ## 4. Implementation Details
 
